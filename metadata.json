@@ -1,0 +1,6 @@
+{
+  "name": "Huma",
+  "description": "Your custom interactive voice companion who talks to you like a loving friend, with offline privacy mode and native video creation engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
